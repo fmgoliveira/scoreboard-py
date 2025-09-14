@@ -5,7 +5,7 @@
 
 ***
 
-## __Download & Run__
+## __Download & Run the Code__
  * Download the code and *open the* ***ScoreBoard.exe*** *app*
  * **Easy to run:** *Just open the app!*
 ***
